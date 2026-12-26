@@ -30,6 +30,7 @@
     <li><strong>กล้องและรูปภาพ:</strong> ใช้เฉพาะเมื่อคุณเลือกถ่ายรูปเสาที่จอดรถเอง เพื่อเก็บไว้บนเครื่องของคุณ</li>
     <li><strong>ตัวระบุเครื่องแบบแฮช (Hashed Device ID):</strong> ใช้ค่า SHA-256 hash ของ <code>ANDROID_ID</code> เฉพาะบนเครื่องเพื่อป้องกันการแก้ไขสิทธิ์ทดลองใช้ (ไม่มีการเก็บ IMEI, MAC Address หรือส่งออกนอกเครื่องในเวอร์ชัน 1.0)</li>
     <li><strong>การแจ้งเตือนในเครื่อง:</strong> ใช้แจ้งเตือนรอบเอกสาร นับเวลาจอดฟรี และคำแนะนำชาร์จ LFP 100%</li>
+    <li><strong>การชำระเงินผ่าน Google Play Billing:</strong> ใช้สิทธิ์ <code>INTERNET</code> และระบบ Google Play Billing เพื่อโหลดราคา ดำเนินการสมัครสมาชิก/ซื้อในแอป และกู้คืนการซื้อ ข้อมูลบัตร/บัญชีธนาคารจัดการโดย Google Play โดยตรง แอป SOHEV ไม่เห็นหรือจัดเก็บข้อมูลการชำระเงินของคุณ</li>
     <li><strong>บริการภายนอกเมื่อผู้ใช้กดเปิดเอง:</strong> เมื่อกดนำทางไปหารถ, ค้นหาตู้ชาร์จ, โทรแจ้งเคลม หรือแชร์ PDF/JSON ระบบจะส่งต่อให้แอปที่คุณเลือก (เช่น Google Maps, โทรศัพท์, LINE) ซึ่งอยู่ภายใต้นโยบายของบริการนั้นๆ</li>
   </ul>
 
@@ -42,6 +43,7 @@
     <li><strong>Camera / Photos:</strong> Used only when you choose to photograph a parking pillar; stored locally.</li>
     <li><strong>Hashed Device Identifier:</strong> A local SHA-256 hash of <code>ANDROID_ID</code> (never IMEI/MAC) is stored on-device solely to prevent local tampering with trial entitlements.</li>
     <li><strong>Notifications:</strong> Local notifications only (document reminders, free parking timer, LFP calibration guide).</li>
+    <li><strong>Google Play Billing:</strong> Uses <code>INTERNET</code> and Google Play Billing solely to fetch localized pricing, process subscriptions/in-app purchases, and restore entitlements. Payment instruments are handled directly by Google Play; SOHEV never sees or stores card or bank details.</li>
     <li><strong>User-Initiated External Actions:</strong> Opening Google Maps, dialing roadside assistance, opening links, or sharing exported PDF/JSON files hands control to the selected external app.</li>
   </ul>
 
