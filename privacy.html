@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SOHEV — Privacy Policy / นโยบายความเป็นส่วนตัว</title>
+<style>
+  body { font-family: system-ui, -apple-system, 'Sarabun', sans-serif; background:#0A1115; color:#E8F0F6; line-height:1.65; margin:0; padding:32px 18px; }
+  .wrap { max-width:780px; margin:0 auto; background:#121A21; border:1px solid #24303B; border-radius:18px; padding:30px 28px; }
+  h1 { color:#2DE09B; margin:0 0 6px; font-size:28px; }
+  h2 { color:#FFFFFF; margin-top:26px; font-size:19px; border-bottom:1px solid #24303B; padding-bottom:6px; }
+  p, li { color:#C8D4DF; font-size:15px; }
+  .meta { color:#8FA1B2; font-size:13px; margin-bottom:20px; }
+  .pill { display:inline-block; background:#102920; color:#2DE09B; border:1px solid #2DE09B55; padding:3px 12px; border-radius:999px; font-size:12px; font-weight:600; }
+  a { color:#2DE09B; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <span class="pill">SOHEV · v1.0</span>
+  <h1>นโยบายความเป็นส่วนตัว / Privacy Policy</h1>
+  <div class="meta">Effective Date: December 26, 2026 · App ID: <code>app.sohev.sohev</code> · Contact: <a href="mailto:support@sohev.app">support@sohev.app</a></div>
+
+  <h2>ภาษาไทย (สรุปสำคัญ)</h2>
+  <p><strong>SOHEV</strong> เป็นแอปผู้ช่วยดูแลรถยนต์ไฟฟ้าแบบ <strong>Local-First (เก็บข้อมูลไว้บนเครื่องผู้ใช้เท่านั้นในเวอร์ชัน 1.0)</strong> เราให้ความสำคัญกับความเป็นส่วนตัวและไม่ขายหรือแชร์ข้อมูลส่วนบุคคลของคุณกับบุคคลภายนอก</p>
+  <ul>
+    <li><strong>ข้อมูลรถยนต์และค่าชาร์จ:</strong> ค่าแบตเตอรี่ (SOH, SoC, แรงดัน/อุณหภูมิ CMU, VIN ที่ถูกปิดบังบางส่วน, เลขไมล์), บันทึกค่าไฟ และรายการรายจ่าย ทั้งหมดเก็บในฐานข้อมูล SQLite บนเครื่องของคุณเท่านั้น คุณสามารถส่งออกเป็น JSON/CSV หรือลบแอปเพื่อลบข้อมูลได้ทันที</li>
+    <li><strong>Bluetooth (OBD2):</strong> ใช้เฉพาะเชื่อมต่ออุปกรณ์สแกน OBD2 แบบอ่านอย่างเดียว (Read-Only) เท่านั้น ไม่ส่งข้อมูลไปยังเซิร์ฟเวอร์ใดๆ</li>
+    <li><strong>ตำแหน่งที่ตั้ง (Location — ขณะใช้งานแอปเท่านั้น):</strong> ใช้เฉพาะเมื่อคุณกดบันทึกจุดจอดรถ แชร์พิกัด SOS หรือใช้ค้นหาสถานีชาร์จใกล้เคียง ไม่มีการติดตามตำแหน่งในเบื้องหลัง</li>
+    <li><strong>กล้องและรูปภาพ:</strong> ใช้เฉพาะเมื่อคุณเลือกถ่ายรูปเสาที่จอดรถเอง เพื่อเก็บไว้บนเครื่องของคุณ</li>
+    <li><strong>ตัวระบุเครื่องแบบแฮช (Hashed Device ID):</strong> ใช้ค่า SHA-256 hash ของ <code>ANDROID_ID</code> เฉพาะบนเครื่องเพื่อป้องกันการแก้ไขสิทธิ์ทดลองใช้ (ไม่มีการเก็บ IMEI, MAC Address หรือส่งออกนอกเครื่องในเวอร์ชัน 1.0)</li>
+    <li><strong>การแจ้งเตือนในเครื่อง:</strong> ใช้แจ้งเตือนรอบเอกสาร นับเวลาจอดฟรี และคำแนะนำชาร์จ LFP 100%</li>
+    <li><strong>บริการภายนอกเมื่อผู้ใช้กดเปิดเอง:</strong> เมื่อกดนำทางไปหารถ, ค้นหาตู้ชาร์จ, โทรแจ้งเคลม หรือแชร์ PDF/JSON ระบบจะส่งต่อให้แอปที่คุณเลือก (เช่น Google Maps, โทรศัพท์, LINE) ซึ่งอยู่ภายใต้นโยบายของบริการนั้นๆ</li>
+  </ul>
+
+  <h2>English Summary</h2>
+  <p><strong>SOHEV</strong> is a <strong>Local-First</strong> EV companion app. In version 1.0, all vehicle diagnostics, charging sessions, expenses, and parking notes remain strictly on your device. We do not collect, sell, or share your personal data with third parties.</p>
+  <ul>
+    <li><strong>Vehicle &amp; Energy Data:</strong> Stored locally in SQLite on your device. You can export your data (JSON/CSV) or delete it anytime by clearing app storage or uninstalling the app.</li>
+    <li><strong>Bluetooth (OBD2):</strong> Used solely to connect to OBD2 adapters in strict read-only mode. On Android 12+, <code>BLUETOOTH_SCAN</code> is declared with <code>neverForLocation</code>.</li>
+    <li><strong>Location (While Using App Only):</strong> Used strictly when you tap Save Parking Spot, Share SOS Coordinates, or open nearby chargers. No background location tracking is performed.</li>
+    <li><strong>Camera / Photos:</strong> Used only when you choose to photograph a parking pillar; stored locally.</li>
+    <li><strong>Hashed Device Identifier:</strong> A local SHA-256 hash of <code>ANDROID_ID</code> (never IMEI/MAC) is stored on-device solely to prevent local tampering with trial entitlements.</li>
+    <li><strong>Notifications:</strong> Local notifications only (document reminders, free parking timer, LFP calibration guide).</li>
+    <li><strong>User-Initiated External Actions:</strong> Opening Google Maps, dialing roadside assistance, opening links, or sharing exported PDF/JSON files hands control to the selected external app.</li>
+  </ul>
+
+  <h2>การลบข้อมูล / Data Deletion</h2>
+  <p>เนื่องจากเวอร์ชัน 1.0 ไม่มีการสร้างบัญชีบนเซิร์ฟเวอร์ ข้อมูลทั้งหมดจะถูกลบถาวรเมื่อคุณล้างข้อมูลแอป (Clear Storage) หรือถอนการติดตั้งแอป SOHEV ดูรายละเอียดเพิ่มเติมได้ที่ <a href="delete-account.html">หน้าการลบข้อมูล</a></p>
+
+  <h2>ติดต่อเรา / Contact</h2>
+  <p>หากมีคำถามด้านความเป็นส่วนตัว กรุณาติดต่อ <a href="mailto:support@sohev.app">support@sohev.app</a> (กรุณาเปลี่ยนเป็นอีเมลจริงของคุณก่อนเผยแพร่)</p>
+</div>
+</body>
+</html>
